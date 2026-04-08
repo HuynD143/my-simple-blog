@@ -1,0 +1,254 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background: linear-gradient(135deg, #f4f7fb, #e9eefc);
+  color: #1e293b;
+  min-height: 100vh;
+}
+
+a {
+  text-decoration: none;
+}
+
+button,
+input,
+textarea {
+  font: inherit;
+}
+
+/* ── Layout ─────────────────────────────────── */
+
+.app {
+  min-height: 100vh;
+}
+
+.container {
+  width: min(1100px, 92%);
+  margin: 0 auto;
+}
+
+/* ── Header & Nav ────────────────────────────── */
+
+.header {
+  background: #0f172a;
+  color: white;
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.header .container {
+  min-height: 72px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+  padding: 12px 0;
+}
+
+.logo {
+  font-size: 26px;
+  font-weight: 700;
+  color: white;
+  white-space: nowrap;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+
+.nav-separator {
+  color: rgba(255, 255, 255, 0.35);
+  padding: 0 8px;
+  font-weight: 300;
+  font-size: 18px;
+}
+
+.nav-link {
+  color: white;
+  padding: 8px 16px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  cursor: pointer;
+  border: none;
+  background: transparent;
+  transition: background 0.2s;
+  white-space: nowrap;
+}
+
+.nav-link:hover {
+  background: rgba(255, 255, 255, 0.12);
+}
+
+/* ── Main content ────────────────────────────── */
+
+.main-content {
+  padding: 36px 0 60px;
+}
+
+/* ── Page card ───────────────────────────────── */
+
+.page-card {
+  background: white;
+  border-radius: 18px;
+  padding: 32px 36px;
+  box-shadow: 0 8px 28px rgba(15, 23, 42, 0.08);
+  text-align: left;
+}
+
+.page-card h2 {
+  margin-top: 14px;
+  margin-bottom: 12px;
+  font-size: 32px;
+  color: #0f172a;
+}
+
+.page-card > p {
+  color: #475569;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+/* ── Badge ───────────────────────────────────── */
+
+.badge {
+  display: inline-block;
+  padding: 6px 14px;
+  border-radius: 999px;
+  background: #dbeafe;
+  color: #1d4ed8;
+  font-size: 13px;
+  font-weight: 700;
+}
+
+/* ── Posts grid ──────────────────────────────── */
+
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+  margin-top: 24px;
+}
+
+.post-item {
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  padding: 22px;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.22s ease, box-shadow 0.22s ease;
+}
+
+.post-item:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.08);
+}
+
+.post-item h3 {
+  margin-bottom: 10px;
+  font-size: 17px;
+  color: #0f172a;
+}
+
+.post-item p {
+  flex: 1;
+  margin-bottom: 18px;
+  color: #64748b;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+/* ── Buttons ─────────────────────────────────── */
+
+.read-more-btn {
+  display: inline-block;
+  background: #2563eb;
+  color: white;
+  padding: 10px 18px;
+  border-radius: 9px;
+  font-size: 14px;
+  font-weight: 600;
+  text-align: center;
+  transition: background 0.2s;
+  align-self: flex-start;
+}
+
+.read-more-btn:hover {
+  background: #1d4ed8;
+}
+
+/* ── Back link ───────────────────────────────── */
+
+.back-link {
+  display: inline-block;
+  margin-top: 20px;
+  color: #2563eb;
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.back-link:hover {
+  text-decoration: underline;
+}
+
+/* ── Forms ───────────────────────────────────── */
+
+input,
+textarea {
+  border: 1px solid #cbd5e1;
+  padding: 8px 10px;
+  border-radius: 6px;
+  width: 260px;
+  outline: none;
+}
+
+input:focus,
+textarea:focus {
+  border-color: #2563eb;
+}
+
+button {
+  padding: 8px 16px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+.text-success {
+  color: #16a34a;
+  margin-top: 8px;
+}
+
+/* ── Misc ─────────────────────────────────────── */
+
+.error-page {
+  text-align: center;
+}
+
+@media (max-width: 640px) {
+  .header .container {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 8px;
+    padding: 14px 0;
+  }
+
+  .page-card {
+    padding: 22px 20px;
+  }
+}
